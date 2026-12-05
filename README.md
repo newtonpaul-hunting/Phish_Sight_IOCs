@@ -2,7 +2,7 @@
 
 Phishing and malware-delivery indicators, and the kit backends behind them (phishing panels, C2 and mobile exploit
 servers), confirmed as malicious by [PhishSight](https://newtonpaul.com). Updated automatically when new indicators
-are confirmed. Last change: **2026-12-05 10:08 UTC**.
+are confirmed. Last change: **2026-12-05 11:02 UTC**.
 
 | Folder | Indicators |
 |---|---|

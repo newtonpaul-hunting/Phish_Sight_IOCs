@@ -2,13 +2,13 @@
 
 Phishing and malware-delivery indicators, and the kit backends behind them (phishing panels, C2 and mobile exploit
 servers), confirmed as malicious by [PhishSight](https://newtonpaul.com). Updated automatically when new indicators
-are confirmed. Last change: **2026-12-23 12:44 UTC**.
+are confirmed. Last change: **2026-12-23 13:42 UTC**.
 
 | Folder | Indicators |
 |---|---|
 | [`credential-phishing/`](credential-phishing/) | 2,682 |
 | [`device-code-phishing/`](device-code-phishing/) | 2,952 |
-| [`clickfix/`](clickfix/) | 5,695 |
+| [`clickfix/`](clickfix/) | 5,688 |
 | [`malware/`](malware/) | 483 |
 | [`kit-backends/`](kit-backends/) | 1,082 |
 | [`payloads/`](payloads/) | 366 files |
